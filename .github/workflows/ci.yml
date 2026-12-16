@@ -1,0 +1,22 @@
+name: ci
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check that the README has the required heading
+        env:
+          REQUIRED_HEADING: ${{ vars.README_REQUIRED_HEADING }}
+        run: |
+          if [ -n "$REQUIRED_HEADING" ] && ! grep -qxF -- "$REQUIRED_HEADING" README.md; then
+            echo "README.md must have the heading '$REQUIRED_HEADING', with a short text under it."
+            exit 1
+          fi
