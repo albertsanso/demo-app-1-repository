@@ -26,6 +26,7 @@ A change reaches `main` through a pull request, in these steps:
 
 ## Maintainer
 
-This repository is maintained by Albert Sansó Garrido
-([@albertsanso](https://github.com/albertsanso)), who owns it on GitHub.
-Questions about it or about changes to it go to him.
+This repository is maintained by the GitHub account
+[@albertsanso](https://github.com/albertsanso), the owner of the repository
+on GitHub. Questions about the repository or about changes to it go to
+[@albertsanso](https://github.com/albertsanso).
