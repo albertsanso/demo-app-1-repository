@@ -23,3 +23,9 @@ A change reaches `main` through a pull request, in these steps:
    if not.
 4. When the checks pass and the pull request is accepted, it is merged into
    `main` with a merge commit.
+
+## Maintainer
+
+This repository is maintained by Albert Sansó Garrido
+([@albertsanso](https://github.com/albertsanso)), who owns it on GitHub.
+Questions about it or about changes to it go to him.
