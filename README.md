@@ -9,6 +9,11 @@ run tasks through the factory's stages, such as implementing and reviewing a
 change, and to see the results. It does not hold a product or production
 code, so changes here are experiments and can be made or discarded freely.
 
+## Status
+
+Experimental. The repository is in active use as a sandbox for the factory,
+and its content may change or be discarded at any time.
+
 ## How a change reaches main
 
 A change reaches `main` through a pull request, in these steps:
