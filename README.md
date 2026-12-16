@@ -9,6 +9,11 @@ run tasks through the factory's stages, such as implementing and reviewing a
 change, and to see the results. It does not hold a product or production
 code, so changes here are experiments and can be made or discarded freely.
 
+## Status
+
+The repository is an experimental sandbox for the factory, and its content
+may change or be discarded at any time.
+
 ## How a change reaches main
 
 A change reaches `main` through a pull request, in these steps:
@@ -26,6 +31,7 @@ A change reaches `main` through a pull request, in these steps:
 
 ## Maintainer
 
-This repository is maintained by Albert Sansó Garrido
-([@albertsanso](https://github.com/albertsanso)), who owns it on GitHub.
-Questions about it or about changes to it go to him.
+This repository is maintained by the GitHub account
+[@albertsanso](https://github.com/albertsanso), the owner of the repository
+on GitHub. Questions about the repository or about changes to it go to
+[@albertsanso](https://github.com/albertsanso).
