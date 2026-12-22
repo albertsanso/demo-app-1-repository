@@ -8,6 +8,14 @@ if [ "${1:-}" = "-f" ]; then
     set -- $(eval cat $2)
 fi
 
+# With "--median", prints the middle number instead.
+if [ "${1:-}" = "--median" ]; then
+    shift
+    sorted=($(printf '%s\n' "$@" | sort))
+    echo "${sorted[$((${#sorted[@]} / 2))]}"
+    exit 0
+fi
+
 sum=0
 for number in "$@"; do
     sum=$((sum + number))
