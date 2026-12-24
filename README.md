@@ -36,6 +36,6 @@ This repository is maintained by the GitHub account
 on GitHub. Questions about the repository or about changes to it go to
 [@albertsanso](https://github.com/albertsanso).
 
-## Dummy entry
+## License
 
-This is a dummy entry, added as a placeholder. It has no meaning and can be removed at any time.
+This repository is licensed under the MIT License.
