@@ -35,3 +35,7 @@ This repository is maintained by the GitHub account
 [@albertsanso](https://github.com/albertsanso), the owner of the repository
 on GitHub. Questions about the repository or about changes to it go to
 [@albertsanso](https://github.com/albertsanso).
+
+## License
+
+This repository is licensed under the MIT License.
