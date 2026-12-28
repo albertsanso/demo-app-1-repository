@@ -29,6 +29,11 @@ A change reaches `main` through a pull request, in these steps:
 4. When the checks pass and the pull request is accepted, it is merged into
    `main` with a merge commit.
 
+## Tests
+
+The tests are the scripts in `src/test/sh/`, and each one is run with `bash`
+from the repository root, for example `bash src/test/sh/average_test.sh`.
+
 ## Maintainer
 
 This repository is maintained by the GitHub account
