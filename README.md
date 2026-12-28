@@ -12,7 +12,7 @@ code, so changes here are experiments and can be made or discarded freely.
 ## Status
 
 The repository is an experimental sandbox for the factory, and its content
-may change or be discarded at any time.
+may change or be discarded at any time. Its builds are read by the factory.
 
 ## How a change reaches main
 
