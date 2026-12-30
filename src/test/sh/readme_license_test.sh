@@ -54,15 +54,20 @@ body_is_one_sentence() {
 }
 body_is_expected_sentence() { [ "$(section_body)" = "This repository is licensed under the MIT License." ]; }
 
-# AC-3: nothing above the License section changes compared with the base commit.
+# AC-3: nothing above the License section changes compared with the base commit,
+# apart from the '## Tests' section that was added after it.
 base_rev="${BASE_REV:-2dd3df9c69892789266b6ff42a7143101b223d37}"
+# Drops the '## Tests' section: its heading and every line up to the next heading.
+without_tests_section() {
+    awk '/^## Tests$/ { skip = 1; next } skip && /^#+ / { skip = 0 } !skip'
+}
 prefix_unchanged() {
     local l
     l="$(grep -nxF -- '## License' "$readme" | cut -d: -f1)"
     [ -n "$l" ] || return 1
     git cat-file -e "$base_rev:$readme" 2>/dev/null || { echo "SKIP-AS-FAIL: base $base_rev not available" >&2; return 1; }
     # The new section is preceded by one blank separator line.
-    diff <(git show "$base_rev:$readme") <(head -n $((l - 2)) "$readme") >/dev/null
+    diff <(git show "$base_rev:$readme") <(head -n $((l - 2)) "$readme" | without_tests_section) >/dev/null
 }
 separator_is_blank() {
     local l
