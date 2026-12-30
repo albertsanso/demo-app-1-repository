@@ -1,0 +1,16 @@
+name: deploy
+
+# Records a deployment to "production" for each release tag. There is no server behind it.
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - run: echo "Deployed $GITHUB_REF_NAME at $GITHUB_SHA"
