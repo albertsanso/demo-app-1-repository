@@ -5,7 +5,7 @@ set -eu
 
 if [ "${1:-}" = "-f" ]; then
     # shellcheck disable=SC2046
-    set -- $(eval cat $2)
+    set -- $(cat -- "$2")
 fi
 
 sum=0
